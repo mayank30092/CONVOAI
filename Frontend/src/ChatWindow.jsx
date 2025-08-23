@@ -71,7 +71,7 @@ function ChatWindow() {
     <div className="chatWindow">
       <div className="navbar">
         <span>
-          SigmaGPT <i className="fa-solid fa-chevron-down"></i>
+          CONVOAI <i className="fa-solid fa-chevron-down"></i>
         </span>
         <div className="userIconDiv" onClick={handleProfileClick}>
           <span className="userIcon">
@@ -109,7 +109,7 @@ function ChatWindow() {
           </div>
         </div>
         <p className="info">
-          SigmaGPT can make mistakes. Check important info. See Cookie
+          CONVOAI can make mistakes. Check important info. See Cookie
           Preferences.
         </p>
       </div>
